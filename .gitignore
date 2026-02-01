@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project-specific
+
+# Large datasets (archived, not needed for teammates)
+data/_archived/
+data/ipsc_cell_crops/
+
+# Output directories (generated, not needed in git)
+data/test_output/
+data/confluency_output/
+
+# Caco2 model (not used, iPSC model is tracked)
+live_dead_classifier_caco2.pth
+
+# Patched/local files
+*.patched.txt
